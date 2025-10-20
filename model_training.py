@@ -15,6 +15,7 @@ TRAINING_LOG_FILEPATH = f"{C.DIR_UNET_MAIN}/training_log_BS{BATCH_SIZE}_NE{NUM_E
 ##############################
 
 current_model_attrs = DefineModelAttributes(is_train=True,
+                                            is_patches=True,
                                             with_terrains=['diff'],
                                             predictor_vars=['t2m'],
                                             target_vars=['t2m'],
