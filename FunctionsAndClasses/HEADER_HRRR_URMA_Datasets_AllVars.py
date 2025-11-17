@@ -1,5 +1,3 @@
-# Shortcut file to gather the Datasets, because I wrote the scripts to be annoying... my fault
-
-from FunctionsAndClasses.HRRR_URMA_Datasets_AllVars_Patches import *
-from FunctionsAndClasses.HRRR_URMA_Datasets_AllVars_Western_Domain import *
+# Only one line for this demo - normally this imports several more classes but they're not present here. Easiest to do this rather than restructure the rest of the codebase
+from FunctionsAndClasses.HRRR_URMA_Datasets_AllVars_CONUS import *
 
