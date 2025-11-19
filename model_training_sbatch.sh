@@ -12,8 +12,6 @@
 #SBATCH --partition=u1-h100
 #SBATCH --gres=gpu:h100:2
 
-#SBATCH --exclude=u22g03 #This node has a failing GPU and shouldn't be used
-
 export OMP_NUM_THREADS=24 #must match --cpus-per-task
 
 module load python

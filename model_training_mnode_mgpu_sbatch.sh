@@ -13,7 +13,6 @@
 #SBATCH --gres=gpu:2                 # 2 GPUs per node
 # NO --gpus-per-task - let all GPUs be visible to the launcher task
 
-# --exclude=u22g03 #This node has a failing GPU and shouldn't be used
 #SBATCH --export=ALL
 
 echo "Starting job"
