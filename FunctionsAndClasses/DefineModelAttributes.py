@@ -289,6 +289,8 @@ class DefineModelAttributes():
         """
         if not is_different_path:
             self.set_model_attrs_from_savename(model_savename)
+            if model_savename.endswith(".pt"):
+                model_savename = model_savename[:-3] #hack to ensure savenames with .pt still work
         
         if self.dataset is None:
             self.create_dataset()
